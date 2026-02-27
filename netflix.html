@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix - Primora Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.back{
+    color:#38bdf8;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.hero{
+    margin-top:20px;
+    background:url('https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=1200&q=80') center/cover;
+    height:250px;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero h1{
+    background:rgba(0,0,0,0.6);
+    padding:15px 25px;
+    border-radius:10px;
+    font-size:28px;
+}
+
+.description{
+    margin-top:30px;
+    line-height:1.7;
+    color:#cbd5e1;
+}
+
+.features{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.feature-box{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+}
+
+.feature-box h3{
+    margin:0 0 10px 0;
+    font-size:16px;
+}
+
+.pricing{
+    margin-top:40px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.price{
+    font-size:20px;
+    font-weight:700;
+    color:#22c55e;
+}
+
+button{
+    background:#e50914;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    color:white;
+}
+
+button:hover{
+    opacity:0.85;
+}
+
+.note{
+    margin-top:15px;
+    font-size:13px;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<a href="index.html" class="back">← Kembali</a>
+
+<div class="hero">
+    <h1>🍿 Netflix</h1>
+</div>
+
+<div class="description">
+Netflix menyediakan ribuan film, series, dan original content eksklusif dari berbagai negara. 
+Mulai dari drama Korea, film Hollywood, anime, hingga serial global seperti Stranger Things dan Money Heist.
+Streaming kualitas HD & Full HD dengan update konten rutin setiap minggu.
+</div>
+
+<div class="features">
+    <div class="feature-box">
+        <h3>🔥 Netflix Original</h3>
+        <p>Serial & film eksklusif yang hanya ada di Netflix.</p>
+    </div>
+    <div class="feature-box">
+        <h3>🌍 Konten Global</h3>
+        <p>Koleksi film & series dari berbagai negara.</p>
+    </div>
+    <div class="feature-box">
+        <h3>📱 Multi Device</h3>
+        <p>Bisa ditonton di HP, Laptop, Smart TV.</p>
+    </div>
+</div>
+
+<div class="pricing">
+
+    <div class="card">
+        <div>
+            <strong>1 Bulan – Sharing 1P2U</strong>
+        </div>
+        <div>
+            <span class="price">Rp35.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483'">
+                Order
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>
+            <strong>1 Bulan – Sharing 1P1U</strong>
+        </div>
+        <div>
+            <span class="price">Rp45.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483'">
+                Order
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>
+            <strong>1 Bulan – Private</strong>
+        </div>
+        <div>
+            <span class="price">Rp120.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483'">
+                Order
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<div class="note">
+Akun sharing seller. Garansi sesuai ketentuan. Fast respon & fast proses.
+</div>
+
+</div>
+
+</body>
+</html>

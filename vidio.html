@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIDIO Premium - Primora Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.back{
+    color:#ef4444;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.hero{
+    margin-top:20px;
+    background:url('https://images.unsplash.com/photo-1606813909359-4dbef9f43c4b?auto=format&fit=crop&w=1200&q=80') center/cover;
+    height:250px;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero h1{
+    background:rgba(0,0,0,0.6);
+    padding:15px 25px;
+    border-radius:10px;
+    font-size:28px;
+}
+
+.description{
+    margin-top:30px;
+    line-height:1.7;
+    color:#cbd5e1;
+}
+
+.features{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.feature-box{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+}
+
+.feature-box h3{
+    margin:0 0 10px 0;
+    font-size:16px;
+}
+
+.pricing{
+    margin-top:40px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.price{
+    font-size:20px;
+    font-weight:700;
+    color:#ef4444;
+}
+
+button{
+    background:#ef4444;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    color:white;
+}
+
+button:hover{
+    opacity:0.85;
+}
+
+.note{
+    margin-top:15px;
+    font-size:13px;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<a href="index.html" class="back">← Kembali</a>
+
+<div class="hero">
+    <h1>🎥 VIDIO Premium</h1>
+</div>
+
+<div class="description">
+Vidio Premium memberikan akses ke ribuan film, series lokal & internasional,
+serta tayangan olahraga eksklusif seperti Liga 1, Liga Champions, dan berbagai
+event live streaming lainnya.
+</div>
+
+<div class="features">
+    <div class="feature-box">
+        <h3>⚽ Live Sports</h3>
+        <p>Akses pertandingan Liga 1, UCL, dan event olahraga premium.</p>
+    </div>
+    <div class="feature-box">
+        <h3>🎬 Film & Series</h3>
+        <p>Konten lokal dan internasional lengkap.</p>
+    </div>
+    <div class="feature-box">
+        <h3>📱 Multi Device</h3>
+        <p>Bisa akses via HP, Tablet, Laptop, dan Smart TV.</p>
+    </div>
+</div>
+
+<div class="pricing">
+
+    <div class="card">
+        <div>
+            <strong>1 Bulan – Sharing 2U All Device</strong>
+        </div>
+        <div>
+            <span class="price">Rp23.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483?text=Saya%20mau%20Vidio%20Sharing%202U%20All%20Device'">
+                Order
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>
+            <strong>1 Bulan – Private All Device</strong>
+        </div>
+        <div>
+            <span class="price">Rp42.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483?text=Saya%20mau%20Vidio%20Private%20All%20Device'">
+                Order
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>
+            <strong>1 Bulan – Private Mobile</strong>
+        </div>
+        <div>
+            <span class="price">Rp26.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483?text=Saya%20mau%20Vidio%20Private%20Mobile'">
+                Order
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>
+            <strong>1 Bulan – Sharing Mobile</strong>
+        </div>
+        <div>
+            <span class="price">Rp17.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483?text=Saya%20mau%20Vidio%20Sharing%20Mobile'">
+                Order
+            </button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>
+            <strong>1 Tahun – Private TV Only</strong>
+        </div>
+        <div>
+            <span class="price">Rp15.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483?text=Saya%20mau%20Vidio%201%20Tahun%20TV%20Only'">
+                Order
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<div class="note">
+All Device: HP, Tablet, TV, PC, Laptop.<br>
+Mobile: HP & Tablet only.<br>
+Garansi sesuai masa aktif.
+</div>
+
+</div>
+
+</body>
+</html>

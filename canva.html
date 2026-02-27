@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canva Pro - Primora Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#132544);
+    color:white;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+a.back{
+    color:#38bdf8;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.hero{
+    margin-top:20px;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1200&q=80') center/cover;
+    height:280px;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+.description{
+    margin-top:30px;
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+.features{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.feature{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+}
+
+.feature h3{
+    margin:0 0 10px;
+}
+
+.pricing{
+    margin-top:50px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.price{
+    font-size:22px;
+    font-weight:700;
+    color:#22c55e;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+button:hover{
+    opacity:0.85;
+}
+
+.note{
+    margin-top:20px;
+    font-size:13px;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<a href="index.html" class="back">← Kembali</a>
+
+<div class="hero">
+    <h1>🎨 Canva Pro</h1>
+</div>
+
+<div class="description">
+Canva Pro adalah platform desain online dengan jutaan template premium, elemen grafis, font, dan fitur AI.  
+Cocok untuk content creator, UMKM, social media admin, dan kebutuhan branding profesional.
+</div>
+
+<div class="features">
+    <div class="features">
+    <div class="feature">
+        <h3>🎨 100+ Juta Asset</h3>
+        <p>Template, font, foto, video, dan elemen premium tanpa watermark.</p>
+    </div>
+
+    <div class="feature">
+        <h3>🧠 Fitur AI Premium</h3>
+        <p>Magic Resize, Background Remover, AI Image Generator, dan berbagai tools otomatis lainnya.</p>
+    </div>
+</div>
+</div>
+
+<div class="pricing">
+
+    <div class="card">
+        <div>
+            <strong>1 Bulan + Brand Kit</strong>
+        </div>
+        <div>
+            <span class="price">Rp11.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483'">Order</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>
+            <strong>1 Tahun + Brand Kit</strong>
+        </div>
+        <div>
+            <span class="price">Rp17.000</span>
+            <button onclick="window.location.href='https://wa.me/628891048483'">Order</button>
+        </div>
+    </div>
+
+</div>
+
+<div class="note">
+Akun premium aktif sesuai durasi. Brand Kit aktif. Cocok untuk kebutuhan desain profesional.
+</div>
+
+</div>
+
+</body>
+</html>
